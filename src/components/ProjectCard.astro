@@ -1,0 +1,18 @@
+---
+interface Props {
+    title: string;
+    description: string;
+    link?: string;
+}
+
+const { title, description, link = "#" } = Astro.props;
+---
+
+<a href={link} class="group block p-8 border-[3px] border-black hover:border-accent transition-colors duration-200 hover:-translate-y-1 transform shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-[8px_8px_0px_0px_rgba(225,6,0,1)] bg-white h-full">
+    <h3 class="text-3xl font-heading mb-4 group-hover:text-accent transition-colors">{title}</h3>
+    <p class="text-gray-700 leading-relaxed text-lg">{description}</p>
+    <div class="mt-6 text-base font-bold uppercase tracking-widest text-black group-hover:text-accent flex items-center gap-2">
+        View Details 
+        <span class="group-hover:translate-x-2 transition-transform duration-300">→</span>
+    </div>
+</a>

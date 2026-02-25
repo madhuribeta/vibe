@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<Layout title="About - Beta Madhuri" description="Learn more about Beta Madhuri and her background.">
+	<section class="mb-20 mt-8">
+		<h1 class="text-5xl md:text-7xl font-heading mb-10 border-b-4 border-black pb-6 inline-block">About Me</h1>
+		
+		<div class="prose prose-xl prose-p:leading-relaxed max-w-3xl text-gray-800 mb-16 space-y-8">
+			<p class="text-2xl font-medium text-black">
+				I am Beta Madhuri, an engineer and creator with a passion for minimal aesthetics and maximal performance.
+			</p>
+			
+			<p>
+				(Placeholder Content) My background spans multiple disciplines, from backend systems architecture to frontend user experience design. I believe that tools should empower people without getting in their way, and that the best interfaces are often the ones you barely notice.
+			</p>
+
+			<p>
+				In my free time, I explore graphic design, mechanical keyboards, and reading obscure sci-fi novels. I am always open to discussing new ideas, collaborative open-source projects, and coffee.
+			</p>
+		</div>
+
+		<hr class="border-t-4 border-black mb-16" />
+
+		<h2 class="text-4xl font-heading mb-8">Stay Connected</h2>
+		<NewsletterForm />
+	</section>
+</Layout>

@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+    --color-accent: #E10600;
+    --font-sans: "Switzer", sans-serif;
+    --font-heading: "Khand", sans-serif;
+}
+
+@layer base {
+    body {
+        background-color: white;
+        color: black;
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: var(--font-heading);
+        text-transform: uppercase;
+        font-weight: bold;
+        letter-spacing: -0.025em;
+    }
+}

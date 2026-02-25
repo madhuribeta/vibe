@@ -1,0 +1,50 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+
+const projects = [
+	{
+		title: "Project Alpha",
+		description: "A high-performance e-commerce storefront built with Astro and Tailwind CSS. Features an insanely fast edge-rendered cart.",
+		link: "#"
+	},
+	{
+		title: "OpenSauce Analytics",
+		description: "Privacy-first analytics platform designed to give creators ownership over their traffic data. Zero cookies, 100% transparent.",
+		link: "#"
+	},
+	{
+		title: "Terminal UI Kit",
+		description: "A set of brutalist, monospaced React components inspired by classic CRT monitors and hacker culture.",
+		link: "#"
+	},
+	{
+		title: "Nexus API Gateway",
+		description: "A secure, rate-limited gateway handling millions of requests per day, written in Rust and deployed via WebAssembly.",
+		link: "#"
+	}
+];
+---
+
+<Layout title="Projects - Beta Madhuri" description="View the latest projects built by Beta Madhuri.">
+	<section class="mb-24 mt-8">
+		<h1 class="text-5xl md:text-7xl font-heading mb-6">Selected Works</h1>
+		<p class="text-2xl text-gray-600 mb-16 max-w-2xl">A collection of things I've built, written, or contributed to over the years.</p>
+		
+		<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-24">
+			{projects.map((project) => (
+				<ProjectCard 
+					title={project.title} 
+					description={project.description} 
+					link={project.link} 
+				/>
+			))}
+		</div>
+
+		<hr class="border-t-4 border-black mb-16" />
+
+		<h2 class="text-4xl font-heading mb-8 mx-auto text-center">Never Miss An Update</h2>
+		<NewsletterForm />
+	</section>
+</Layout>

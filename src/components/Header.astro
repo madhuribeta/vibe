@@ -1,0 +1,14 @@
+---
+const currentPath = Astro.url.pathname.replace(/\/$/, '');
+---
+
+<header class="flex flex-col md:flex-row justify-between items-center py-6 border-b-[3px] border-black w-full mb-12">
+    <a href="/" class="text-3xl font-heading font-black tracking-tighter hover:text-accent transition-colors uppercase">
+        Beta Madhuri
+    </a>
+    <nav class="flex gap-6 mt-4 md:mt-0 font-bold px-2 text-lg">
+        <a href="/" class={`hover:text-accent transition-colors ${currentPath === '' ? 'text-accent' : ''}`}>HOME</a>
+        <a href="/about" class={`hover:text-accent transition-colors ${currentPath === '/about' ? 'text-accent' : ''}`}>ABOUT</a>
+        <a href="/projects" class={`hover:text-accent transition-colors ${currentPath === '/projects' ? 'text-accent' : ''}`}>PROJECTS</a>
+    </nav>
+</header>
